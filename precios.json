@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-01",
+  "actualizado": "2026-12-01",
   "diarios": [
     {
       "nombre": "Clarín",
@@ -117,15 +117,15 @@
     {
       "nombre": "Olé",
       "logo": "https://s2.googleusercontent.com/s2/favicons?domain=ole.com.ar&sz=128",
-      "notas": "Mar a Sáb: $2.200 / Dom y Lun: $2.300",
+      "notas": "Mar a Sáb: $2.300 / Dom y Lun: $2.400",
       "precios": {
-        "lunes": 2300.00,
-        "martes": 2200.00,
-        "miercoles": 2200.00,
-        "jueves": 2200.00,
-        "viernes": 2200.00,
-        "sabado": 2200.00,
-        "domingo": 2300.00
+        "lunes": 2400.00,
+        "martes": 2300.00,
+        "miercoles": 2300.00,
+        "jueves": 2300.00,
+        "viernes": 2300.00,
+        "sabado": 2300.00,
+        "domingo": 2400.00
       },
       "feriados": {
         "tipo": "recargo",
