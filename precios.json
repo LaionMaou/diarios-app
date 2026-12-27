@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-19",
   "diarios": [
     {
       "nombre": "Clarín",
@@ -155,15 +155,15 @@
     {
       "nombre": "Perfil",
       "logo": "https://s2.googleusercontent.com/s2/favicons?domain=perfil.com&sz=128",
-      "notas": "Sáb: $8.000 / Dom: $9.400 / Lun a Vie: No sale",
+      "notas": "Sáb: $8.800 / Dom: $10.300 / Lun a Vie: No sale",
       "precios": {
         "lunes": null,
         "martes": null,
         "miercoles": null,
         "jueves": null,
         "viernes": null,
-        "sabado": 8000.00,
-        "domingo": 9400.00
+        "sabado": 8800.00,
+        "domingo": 10300.00
       },
       "feriados": {
         "tipo": "recargo",
