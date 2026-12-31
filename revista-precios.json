@@ -259,6 +259,28 @@
         "valor": 0.00,
         "texto": "Si sale en feriado, se corre al día hábil siguiente"
       }
+    },
+    {
+      "nombre": "Revista Ñ",
+      "logo": "https://static-images.canillitas.artx.com.ar/logos-original/logo-revista-enie.png",
+      "notas": "Mensual · sale el día 1: $16.000",
+      "frecuencia": "mensual",
+      "diaMes": 2,
+      "precio": 12000.00,
+      "precios": {
+        "lunes": null,
+        "martes": null,
+        "miercoles": null,
+        "jueves": null,
+        "viernes": null,
+        "sabado": null,
+        "domingo": null
+      },
+      "feriados": {
+        "tipo": "no_sale",
+        "valor": 0.00,
+        "texto": "Si sale en feriado, se corre al día hábil siguiente"
+      }
     }
   ]
 }
