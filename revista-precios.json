@@ -23,15 +23,15 @@
       }
     },
     {
-      "nombre": "Hola",
+      "nombre": "Hola Argentina",
       "logo": "https://s2.googleusercontent.com/s2/favicons?domain=hola.com&sz=128",
-      "notas": "Semanal · sale los miércoles: $6.500",
+      "notas": "Semanal · sale los miércoles: $11.700",
       "frecuencia": "semanal",
       "diaSemana": "miercoles",
       "precios": {
         "lunes": null,
         "martes": null,
-        "miercoles": 6500.00,
+        "miercoles": 11700.00,
         "jueves": null,
         "viernes": null,
         "sabado": null,
@@ -65,59 +65,17 @@
       }
     },
     {
-      "nombre": "Pronto",
-      "logo": "https://s2.googleusercontent.com/s2/favicons?domain=pronto.com.ar&sz=128",
-      "notas": "Semanal · sale los martes: $4.900",
+      "nombre": "Semanario",
+      "logo": "https://semanario.perfil.com/img/favicon/favicon-16x16.png",
+      "notas": "Semanal · sale los martes: $3.800",
       "frecuencia": "semanal",
       "diaSemana": "martes",
-      "precios": {
-        "lunes": null,
-        "martes": 4900.00,
-        "miercoles": null,
-        "jueves": null,
-        "viernes": null,
-        "sabado": null,
-        "domingo": null
-      },
-      "feriados": {
-        "tipo": "no_sale",
-        "valor": 0.00,
-        "texto": "No sale en feriados"
-      }
-    },
-    {
-      "nombre": "TV y Novelas",
-      "logo": "https://s2.googleusercontent.com/s2/favicons?domain=tvynovelas.com&sz=128",
-      "notas": "Semanal · sale los martes: $5.500",
-      "frecuencia": "semanal",
-      "diaSemana": "martes",
-      "precios": {
-        "lunes": null,
-        "martes": 5500.00,
-        "miercoles": null,
-        "jueves": null,
-        "viernes": null,
-        "sabado": null,
-        "domingo": null
-      },
-      "feriados": {
-        "tipo": "no_sale",
-        "valor": 0.00,
-        "texto": "No sale en feriados"
-      }
-    },
-    {
-      "nombre": "Billiken",
-      "logo": "https://s2.googleusercontent.com/s2/favicons?domain=billiken.com.ar&sz=128",
-      "notas": "Semanal · sale los viernes: $3.900",
-      "frecuencia": "semanal",
-      "diaSemana": "viernes",
       "precios": {
         "lunes": null,
         "martes": null,
-        "miercoles": null,
+        "miercoles": 3800.00,
         "jueves": null,
-        "viernes": 3900.00,
+        "viernes": null,
         "sabado": null,
         "domingo": null
       },
@@ -149,54 +107,12 @@
       }
     },
     {
-      "nombre": "La Nación Revista",
-      "logo": "https://s2.googleusercontent.com/s2/favicons?domain=lanacion.com.ar&sz=128",
-      "notas": "Semanal · sale los domingos (con diario): $5.200",
-      "frecuencia": "semanal",
-      "diaSemana": "domingo",
-      "precios": {
-        "lunes": null,
-        "martes": null,
-        "miercoles": null,
-        "jueves": null,
-        "viernes": null,
-        "sabado": null,
-        "domingo": 5200.00
-      },
-      "feriados": {
-        "tipo": "no_sale",
-        "valor": 0.00,
-        "texto": "No sale en feriados"
-      }
-    },
-    {
-      "nombre": "Viva",
-      "logo": "https://s2.googleusercontent.com/s2/favicons?domain=clarin.com&sz=128",
-      "notas": "Semanal · sale los domingos (con diario): $4.800",
-      "frecuencia": "semanal",
-      "diaSemana": "domingo",
-      "precios": {
-        "lunes": null,
-        "martes": null,
-        "miercoles": null,
-        "jueves": null,
-        "viernes": null,
-        "sabado": null,
-        "domingo": 4800.00
-      },
-      "feriados": {
-        "tipo": "no_sale",
-        "valor": 0.00,
-        "texto": "No sale en feriados"
-      }
-    },
-    {
       "nombre": "Jardín de Genios",
       "logo": "https://s2.googleusercontent.com/s2/favicons?domain=revistagenios.com&sz=128",
-      "notas": "Mensual · sale el día 5: $4.500",
+      "notas": "Mensual · sale el día 5: $8.000",
       "frecuencia": "mensual",
-      "diaMes": 5,
-      "precio": 4500.00,
+      "diaMes": 23,
+      "precio": 8000.00,
       "precios": {
         "lunes": null,
         "martes": null,
@@ -213,12 +129,12 @@
       }
     },
     {
-      "nombre": "National Geographic",
+      "nombre": "Ohlalá Argentina",
       "logo": "https://s2.googleusercontent.com/s2/favicons?domain=nationalgeographic.com&sz=128",
-      "notas": "Mensual · sale el día 10: $9.900",
+      "notas": "Mensual · sale el día 10: $17.000",
       "frecuencia": "mensual",
       "diaMes": 10,
-      "precio": 9900.00,
+      "precio": 17000.00,
       "precios": {
         "lunes": null,
         "martes": null,
@@ -235,12 +151,12 @@
       }
     },
     {
-      "nombre": "Muy Interesante",
+      "nombre": "Lugares",
       "logo": "https://s2.googleusercontent.com/s2/favicons?domain=muyinteresante.com&sz=128",
-      "notas": "Mensual · sale el día 12: $6.900",
+      "notas": "Mensual · sale el día 12: $17.000",
       "frecuencia": "mensual",
       "diaMes": 12,
-      "precio": 6900.00,
+      "precio": 17000.00,
       "precios": {
         "lunes": null,
         "martes": null,
@@ -259,10 +175,76 @@
     {
       "nombre": "Rolling Stone",
       "logo": "https://s2.googleusercontent.com/s2/favicons?domain=rollingstone.com.ar&sz=128",
-      "notas": "Mensual · sale el día 1: $7.500",
+      "notas": "Mensual · sale el día 1: $19.000",
       "frecuencia": "mensual",
       "diaMes": 1,
-      "precio": 7500.00,
+      "precio": 19000.00,
+      "precios": {
+        "lunes": null,
+        "martes": null,
+        "miercoles": null,
+        "jueves": null,
+        "viernes": null,
+        "sabado": null,
+        "domingo": null
+      },
+      "feriados": {
+        "tipo": "no_sale",
+        "valor": 0.00,
+        "texto": "Si sale en feriado, se corre al día hábil siguiente"
+      }
+    },
+    {
+      "nombre": "Jardin de la Argentina",
+      "logo": "https://www.lanacion.com.ar/resizer/v2/logo-marcas-ln-la-nacion-para-techos-de-7Z7NRKDGKBBGPIEFBOUYNX466Q.png?auth=7060689b11e85b1dd045002220daa6ba32913b0303686811205ad4670e7c783a&width=176&quality=70&smart=false",
+      "notas": "Mensual · sale el día 1: $19.000",
+      "frecuencia": "mensual",
+      "diaMes": 1,
+      "precio": 19000.00,
+      "precios": {
+        "lunes": null,
+        "martes": null,
+        "miercoles": null,
+        "jueves": null,
+        "viernes": null,
+        "sabado": null,
+        "domingo": null
+      },
+      "feriados": {
+        "tipo": "no_sale",
+        "valor": 0.00,
+        "texto": "Si sale en feriado, se corre al día hábil siguiente"
+      }
+    },
+    {
+      "nombre": "Revista Elle",
+      "logo": "https://s2.googleusercontent.com/s2/favicons?domain=elle.clarin.com",
+      "notas": "Mensual · sale el día 1: $14.000",
+      "frecuencia": "mensual",
+      "diaMes": 1,
+      "precio": 14000.00,
+      "precios": {
+        "lunes": null,
+        "martes": null,
+        "miercoles": null,
+        "jueves": null,
+        "viernes": null,
+        "sabado": null,
+        "domingo": null
+      },
+      "feriados": {
+        "tipo": "no_sale",
+        "valor": 0.00,
+        "texto": "Si sale en feriado, se corre al día hábil siguiente"
+      }
+    },
+    {
+      "nombre": "ARQ: Diario de Arquitectura",
+      "logo": "https://static-images.canillitas.artx.com.ar/logos-original/logo-revista-arq.png",
+      "notas": "Mensual · sale el día 1: $19.000",
+      "frecuencia": "mensual",
+      "diaMes": 1,
+      "precio": 19000.00,
       "precios": {
         "lunes": null,
         "martes": null,
