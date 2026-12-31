@@ -46,12 +46,12 @@
     {
       "nombre": "Caras",
       "logo": "https://s2.googleusercontent.com/s2/favicons?domain=caras.perfil.com&sz=128",
-      "notas": "Semanal · sale los martes: $5.900",
+      "notas": "Semanal · sale los martes: $10.900",
       "frecuencia": "semanal",
       "diaSemana": "martes",
       "precios": {
         "lunes": null,
-        "martes": 5900.00,
+        "martes": 10900.00,
         "miercoles": null,
         "jueves": null,
         "viernes": null,
@@ -66,7 +66,7 @@
     },
     {
       "nombre": "Semanario",
-      "logo": "https://semanario.perfil.com/img/favicon/favicon-16x16.png",
+      "logo": "https://static-images.canillitas.artx.com.ar/logos-original/logo-revista-semanario.webp",
       "notas": "Semanal · sale los martes: $3.800",
       "frecuencia": "semanal",
       "diaSemana": "martes",
@@ -87,7 +87,7 @@
     },
     {
       "nombre": "Genios",
-      "logo": "https://s2.googleusercontent.com/s2/favicons?domain=revistagenios.com&sz=128",
+      "logo": "https://static-images.canillitas.artx.com.ar/logos-original/logo-revista-genios.png",
       "notas": "Semanal · sale los lunes: $4.500",
       "frecuencia": "semanal",
       "diaSemana": "lunes",
@@ -108,7 +108,7 @@
     },
     {
       "nombre": "Jardín de Genios",
-      "logo": "https://s2.googleusercontent.com/s2/favicons?domain=revistagenios.com&sz=128",
+      "logo": "https://static-images.canillitas.artx.com.ar/logos-original/logo-revista-jardindegenios.jfif",
       "notas": "Mensual · sale el día 5: $8.000",
       "frecuencia": "mensual",
       "diaMes": 23,
@@ -130,7 +130,7 @@
     },
     {
       "nombre": "Ohlalá Argentina",
-      "logo": "https://s2.googleusercontent.com/s2/favicons?domain=nationalgeographic.com&sz=128",
+      "logo": "https://static-images.canillitas.artx.com.ar/logos-original/logo-revista-ohlalaarg.svg",
       "notas": "Mensual · sale el día 10: $17.000",
       "frecuencia": "mensual",
       "diaMes": 10,
@@ -152,7 +152,7 @@
     },
     {
       "nombre": "Lugares",
-      "logo": "https://s2.googleusercontent.com/s2/favicons?domain=muyinteresante.com&sz=128",
+      "logo": "https://static-images.canillitas.artx.com.ar/logos-original/logo-revista-lugares.jpg",
       "notas": "Mensual · sale el día 12: $17.000",
       "frecuencia": "mensual",
       "diaMes": 12,
@@ -174,7 +174,7 @@
     },
     {
       "nombre": "Rolling Stone",
-      "logo": "https://s2.googleusercontent.com/s2/favicons?domain=rollingstone.com.ar&sz=128",
+      "logo": "https://static-images.canillitas.artx.com.ar/logos-original/logo-revista-rolling_stone.png",
       "notas": "Mensual · sale el día 1: $19.000",
       "frecuencia": "mensual",
       "diaMes": 1,
@@ -196,7 +196,7 @@
     },
     {
       "nombre": "Jardin de la Argentina",
-      "logo": "https://www.lanacion.com.ar/resizer/v2/logo-marcas-ln-la-nacion-para-techos-de-7Z7NRKDGKBBGPIEFBOUYNX466Q.png?auth=7060689b11e85b1dd045002220daa6ba32913b0303686811205ad4670e7c783a&width=176&quality=70&smart=false",
+      "logo": "https://static-images.canillitas.artx.com.ar/logos-original/logo-revista-jardindearg-sd.jpg",
       "notas": "Mensual · sale el día 1: $19.000",
       "frecuencia": "mensual",
       "diaMes": 1,
@@ -218,7 +218,7 @@
     },
     {
       "nombre": "Revista Elle",
-      "logo": "https://s2.googleusercontent.com/s2/favicons?domain=elle.clarin.com",
+      "logo": "https://static-images.canillitas.artx.com.ar/logos-original/logo-revista-elle-sd.jpg",
       "notas": "Mensual · sale el día 1: $14.000",
       "frecuencia": "mensual",
       "diaMes": 1,
