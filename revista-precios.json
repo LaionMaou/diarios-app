@@ -66,7 +66,7 @@
     },
     {
       "nombre": "Semanario",
-      "logo": "https://static-images.canillitas.artx.com.ar/logos-original/logo-revista-semanario.webp",
+      "logo": "https://static-images.canillitas.artx.com.ar/logos-original/logo-revista-semanario-square.png",
       "notas": "Semanal · sale los martes: $3.800",
       "frecuencia": "semanal",
       "diaSemana": "martes",
@@ -130,7 +130,7 @@
     },
     {
       "nombre": "Revista Noticias",
-      "logo": "https://static-images.canillitas.artx.com.ar/logos-original/logo-revista-jardindegenios.jfif",
+      "logo": "https://static-images.canillitas.artx.com.ar/logos-original/logo-revista-noticias-square.png",
       "notas": "Mensual · sale el día 5: $8.000",
       "frecuencia": "mensual",
       "diaMes": 23,
