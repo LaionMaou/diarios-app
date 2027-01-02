@@ -4,15 +4,15 @@
     {
       "nombre": "Clarín",
       "logo": "https://s2.googleusercontent.com/s2/favicons?domain=clarin.com&sz=128",
-      "notas": "Lun a Vie: $4.800 / Sáb: $7.200 / Dom: $7.900",
+      "notas": "Lun a Vie: 5.000 / Sáb: $7.500 / Dom: $8.300",
       "precios": {
-        "lunes": 4800.00,
-        "martes": 4800.00,
-        "miercoles": 4800.00,
-        "jueves": 4800.00,
-        "viernes": 4800.00,
-        "sabado": 7200.00,
-        "domingo": 7900.00
+        "lunes": 5000.00,
+        "martes": 5000.00,
+        "miercoles": 5000.00,
+        "jueves": 5000.00,
+        "viernes": 5000.00,
+        "sabado": 7500.00,
+        "domingo": 8300.00
       },
       "feriados": {
         "tipo": "recargo",
@@ -23,15 +23,15 @@
     {
       "nombre": "La Nación",
       "logo": "https://s2.googleusercontent.com/s2/favicons?domain=lanacion.com.ar&sz=128",
-      "notas": "Lun a Vie: $4.800 / Sáb: $7.200 / Dom: $7.900",
+      "notas": "Lun a Vie: $5.300 / Sáb: $8.200 / Dom: $8.700",
       "precios": {
-        "lunes": 4800.00,
-        "martes": 4800.00,
-        "miercoles": 4800.00,
-        "jueves": 4800.00,
-        "viernes": 4800.00,
-        "sabado": 7200.00,
-        "domingo": 7900.00
+        "lunes": 5300.00,
+        "martes": 5300.00,
+        "miercoles": 5300.00,
+        "jueves": 5300.00,
+        "viernes": 5300.00,
+        "sabado": 8200.00,
+        "domingo": 8700.00
       },
       "feriados": {
         "tipo": "recargo",
@@ -80,13 +80,13 @@
     {
       "nombre": "Cronista Comercial",
       "logo": "https://s2.googleusercontent.com/s2/favicons?domain=cronista.com&sz=128",
-      "notas": "Lun a Vie: $3.800 / Sáb y Dom: No sale",
+      "notas": "Lun a Vie: $4.100 / Sáb y Dom: No sale",
       "precios": {
-        "lunes": 3800.00,
-        "martes": 3800.00,
-        "miercoles": 3800.00,
-        "jueves": 3800.00,
-        "viernes": 3800.00,
+        "lunes": 4100.00,
+        "martes": 4100.00,
+        "miercoles": 4100.00,
+        "jueves": 4100.00,
+        "viernes": 4100.00,
         "sabado": null,
         "domingo": null
       },
@@ -155,13 +155,13 @@
     {
       "nombre": "Perfil",
       "logo": "https://s2.googleusercontent.com/s2/favicons?domain=perfil.com&sz=128",
-      "notas": "Sáb: $8.800 / Dom: $10.300 / Lun a Vie: No sale",
+      "notas": " Lun a Vie: $5.500 / Sáb: $8.800 / Dom: $10.300 /",
       "precios": {
-        "lunes": null,
-        "martes": null,
-        "miercoles": null,
-        "jueves": null,
-        "viernes": null,
+        "lunes": 5500,
+        "martes": 5500,
+        "miercoles": 5500,
+        "jueves": 5500,
+        "viernes": 55005,
         "sabado": 8800.00,
         "domingo": 10300.00
       },
